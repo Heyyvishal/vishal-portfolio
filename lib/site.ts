@@ -9,7 +9,7 @@ export const site = {
   phoneHref: "tel:+917338969296",
   whatsapp: "https://wa.me/917338969296",
   github: "https://github.com/Heyyvishal",
-  linkedin: "https://www.linkedin.com/in/Vishal-S",
+  linkedin: "https://www.linkedin.com/in/vishal-s-03ba21302/",
   year: "2026",
   availability: "Available for select projects",
   resumeUrl: "/vishal-s-resume.pdf",
